@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+
+}
+.container{
+    padding: 20px ;
+    margin: 10px;
+}
+
+
+aside{
+    width: 256px;
+    height: 641px;
+    display: flex;
+
+}
+
+
+/* .box{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+.tort{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.Order{
+    color: #935253;
+}
+
+
+
+
